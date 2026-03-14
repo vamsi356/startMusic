@@ -1,0 +1,113 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1c1c1c;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.player {
+    width: 350px;
+    background-color: #282828;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.wrapper {
+    text-align: center;
+}
+
+.details {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.track-art {
+    width: 120px;
+    height: 120px;
+    background-color: #555;
+    margin: 0 auto 10px;
+    border-radius: 10px;
+    background-image: url('album-art.jpg'); /* Placeholder for album art */
+    background-size: cover;
+    background-position: center;
+}
+
+.track-info {
+    margin-top: 10px;
+}
+
+.track-name, .track-artist {
+    font-size: 16px;
+    margin: 5px 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.slider_container {
+    margin: 15px 0;
+}
+
+.slider_container input[type="range"] {
+    width: 100%;
+    appearance: none;
+    background: #1DB954;
+    height: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.slider_container input[type="range"]::-webkit-slider-thumb {
+    appearance: none;
+    width: 15px;
+    height: 15px;
+    background: #fff;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.time-container {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+.fa-5x {
+    color: #1DB954;
+    transition: color 0.3s ease;
+}
+
+.fa-5x:hover {
+    color: #1ED760;
+}
+
+#wave {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#wave .stroke {
+    width: 5px;
+    height: 20px;
+    margin: 0 2px;
+    background: #1DB954;
+    animation: wave 1s infinite;
+}
+
+@keyframes wave {
+    0%, 100% { height: 20px; }
+    50% { height: 40px; }
+}

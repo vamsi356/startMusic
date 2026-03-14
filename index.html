@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <script src="script.py"></script>
+<div class="player">
+    <div class="wrapper">
+        <div class="details">
+            <div class="now-playing">PLAYING 1 OF 5</div>
+            <div class="track-art"></div>
+            <div class="track-info">
+                <div class="track-name">Track Name</div>
+                <div class="track-artist">Track Artist</div>
+            </div>
+        </div>
+
+        <div class="slider_container">
+            <input type="range" id="progress-bar" value="0" max="100">
+            <div class="time-container">
+                <div class="current-time">00:00</div>
+                <div class="total-duration">03:30</div>
+            </div>
+        </div>
+
+        <div class="slider_container">
+            <i class="fa fa-volume-down"></i>
+            <input type="range" id="volume-slider" value="50" max="100">
+            <i class="fa fa-volume-up"></i>
+        </div>
+
+        <div class="buttons">
+            <div class="random-track">
+                <i class="fas fa-random fa-2x" title="Shuffle"></i>
+            </div>
+            <div class="prev-track">
+                <i class="fa fa-step-backward fa-2x" title="Previous"></i>
+            </div>
+            <div class="playpause-track">
+                <i class="fa fa-play-circle fa-5x" title="Play/Pause"></i>
+            </div>
+            <div class="next-track">
+                <i class="fa fa-step-forward fa-2x" title="Next"></i>
+            </div>
+            <div class="repeat-track">
+                <i class="fa fa-repeat fa-2x" title="Repeat"></i>
+            </div>
+        </div>
+
+        <div id="wave">
+            <span class="stroke"></span>
+            <span class="stroke"></span>
+            <span class="stroke"></span>
+            <span class="stroke"></span>
+            <span class="stroke"></span>
+            <span class="stroke"></span>
+            <span class="stroke"></span>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
